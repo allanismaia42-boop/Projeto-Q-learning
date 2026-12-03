@@ -13,7 +13,6 @@ import sys
 import time
 
 import numpy as np
-
 import connection as cn
 
 ACOES = ["left", "right", "jump"]          # ordem das colunas da Q-table
